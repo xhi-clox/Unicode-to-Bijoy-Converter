@@ -1,0 +1,75 @@
+# ==================================
+# Package Managers
+# ==================================
+node_modules/
+.pnpm-store/
+.pnp/
+.pnp.js
+
+# ==================================
+# Build Output
+# ==================================
+dist/
+build/
+release/
+out/
+coverage/
+*.tsbuildinfo
+
+# ==================================
+# Replit Generated
+# ==================================
+.replit-artifact/
+
+# ==================================
+# Logs
+# ==================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==================================
+# Environment Files
+# ==================================
+.env
+.env.local
+.env.development
+.env.production
+!.env.example
+
+# ==================================
+# Cache / Temp
+# ==================================
+.cache/
+.tmp/
+temp/
+vite.config.ts.timestamp*
+
+# ==================================
+# Editors / OS
+# ==================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==================================
+# Optional databases
+# Uncomment if needed
+# ==================================
+# *.db
+# *.sqlite
+# *.sqlite3
+
+# ==================================
+# Keep these tracked
+# ==================================
+# src/
+# public/
+# package.json
+# pnpm-lock.yaml
+# tsconfig.json
+# vite.config.ts
+# components.json
+# index.html
